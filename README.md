@@ -1,4 +1,3 @@
-
 # 👾 80s Arcade Theme for Omarchy Linux 👾
 
 Step back in time and immerse yourself in the neon-drenched, pixel-perfect world of the 1980s arcade. This theme transforms your Omarchy Linux desktop into a retro-futuristic paradise, blending nostalgic aesthetics with modern functionality.
@@ -59,3 +58,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 Made with ❤️ for the Omarchy Linux community.
+
+## Quick Install
+
+```bash
+omarchy-theme-install https://github.com/omarchy/80s-arcade.git
+```
